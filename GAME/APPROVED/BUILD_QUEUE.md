@@ -27,6 +27,8 @@ file and moved on; the business chat answers and sets the line back to WAITING (
 
 **THE SIX GATES, LOCK 103 (Founder 17 Nov 2026, clickable "LOCK it (Recommended)").** The 31 lines held on 16 Nov (42-58, 72-75, 77-79, 96-99, 102-104) are reissued and WAITING: LOCKs 34, 36, 39, 42, 45, 48 and 49 have V2 data, the rest are unchanged; every reissued brief has a Needs row and builds only after the lines whose results it uses. New line 110 puts the six gates into the built screens. (The 16 Nov hold pointed at "QUESTIONS row 16", which is Codex's Jisra Talk question - my slip; it is answered in the line 42 brief.)
 
+**No paste relays (Founder, 4 Dec 2026; L52).** A question for the main chat or Fable goes in QUESTIONS as a "For main chat" / "For Fable" row, this line goes to QUESTION, and Codex stops or moves on. Codex never asks Shakeel to paste, forward or relay a message to another chat.
+
 | # | Added | Brief path | Status (WAITING / BUILT / FAILED / QUESTION) | Built on | Note |
 |---|---|---|---|---|---|
 | 1 | 2026-11-03 | `GAME/APPROVED/LOOK_TEST/BRIEFS/LOOK_TEST_BRIEF_2026-11-03.md` | BUILT | 2026-11-03 | Founder-named task (3 Nov, clickable "See a Godot look test first"), written by Fable before the THE FOUR GATES chat is open: a throwaway stylised night-and-day market street with lanterns, CC0 assets only, 6 screenshots + fps. Not a LOCK, not gameplay. Waits for group line 20 if a fresh chat cannot write |
