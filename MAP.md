@@ -894,3 +894,7 @@ _Stop here unless you need to look up another ID._
 ## Needs attention
 
 - Over the 30 KB limit (1) — split or trim when next edited: DOC-TFG-0004
+
+Documents without a header (1) — add one so they appear above:
+
+- `GAME/APPROVED/TECH_DEBT/BRIEFS/BUILD_BRIEF_2026-12-21_SPLIT_TESTS.md` (1 KB)
